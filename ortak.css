@@ -1,0 +1,17 @@
+*{box-sizing:border-box;margin:0}
+html{scrollbar-width:none;-webkit-text-size-adjust:100%}html::-webkit-scrollbar{display:none}
+body{background:var(--zemin);color:var(--yazi);-webkit-font-smoothing:antialiased}
+a,button{font:inherit;color:inherit;text-decoration:none;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--vurgu);outline-offset:5px;border-radius:3px}
+.film{position:relative}.sahne{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--zemin)}
+.kutu{position:absolute;transform-origin:50% 50%}.kutu>*,.kat{position:absolute;inset:0;width:100%;height:100%;display:block}
+.kutu canvas,.kutu img{pointer-events:none;user-select:none}
+#ilk,#sonr{transition:opacity .25s,visibility 0s}#ilk.yok,#sonr.yok{opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}.kutu canvas.yok{visibility:hidden}
+#isim2{opacity:0;transition:opacity .7s}.yazili #isim2{opacity:1}
+.ic{position:absolute;inset:0 0 auto;height:100vh;height:100svh;pointer-events:none}.ic a,.ic button,.ic input,.ic label{pointer-events:auto}
+[data-g]{opacity:var(--o,0);transform:translate3d(0,calc(var(--s,0)*2.2rem),0)}
+.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01s!important;animation-duration:.01s!important}}
+/* telefonda görsel üstte, yazı altta düz zeminde */
+.perde{position:absolute;inset:0;pointer-events:none;display:none}
+.dik .perde{display:block;background:linear-gradient(to bottom,transparent calc(var(--alt) - 9rem),var(--zemin) calc(var(--alt) - 1rem)),linear-gradient(to bottom,var(--zemin) var(--tepe,0px),transparent calc(var(--tepe,0px) + 7rem))}
